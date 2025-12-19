@@ -1,0 +1,8 @@
+{
+  "name": "NovaBoard - Collaborative Infinite Canvas",
+  "description": "A high-performance online collaborative whiteboard featuring a shape library, connector tools, freehand drawing, tables, and style templates inspired by BoardMix.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
